@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rob's development demo site - LLM benchmarks, tools and experiments." />
+  <title>Rob's Development Demo Site</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="sidebar__brand">
+        <span class="sidebar__logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 3a9 9 0 0 0 0 18"></path>
+          </svg>
+        </span>
+        <span class="sidebar__brand-text">Rob<span class="dim">.dev</span></span>
+        <button class="sidebar__collapse" id="collapseBtn" title="Toggle sidebar" aria-label="Toggle sidebar width">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar__nav">
+        <a class="navitem" href="#home" data-route="home">
+          <span class="navitem__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 11l9-8 9 8"></path>
+              <path d="M5 10v10h14V10"></path>
+            </svg>
+          </span>
+          <span class="navitem__label">Home</span>
+        </a>
+
+        <a class="navitem" href="#benchmarks" data-route="benchmarks">
+          <span class="navitem__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 21V11"></path>
+              <path d="M10 21V5"></path>
+              <path d="M15 21V14"></path>
+              <path d="M20 21V8"></path>
+            </svg>
+          </span>
+          <span class="navitem__label">LLM Benchmarks</span>
+        </a>
+
+        <a class="navitem" href="#tools" data-route="tools">
+          <span class="navitem__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"></path>
+            </svg>
+          </span>
+          <span class="navitem__label">Tools</span>
+        </a>
+
+        <a class="navitem" href="#other" data-route="other">
+          <span class="navitem__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5" cy="12" r="1.6"></circle>
+              <circle cx="12" cy="12" r="1.6"></circle>
+              <circle cx="19" cy="12" r="1.6"></circle>
+            </svg>
+          </span>
+          <span class="navitem__label">Other</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="theme-toggle" id="themeToggle" title="Toggle light / dark" aria-label="Toggle color theme">
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle__label">Theme</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main" id="main">
+      <header class="topbar">
+        <button class="topbar__menu" id="mobileMenuBtn" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+        </button>
+        <div class="topbar__crumbs" id="crumbs">Home</div>
+      </header>
+
+      <section class="view" id="view-home" data-view="home">
+        <div class="hero">
+          <span class="hero__eyebrow">Demo &middot; Work in progress</span>
+          <h1 class="hero__title">Robs development demo site</h1>
+          <p class="hero__desc">
+            A temporary generic description of this space. This is a sandbox for
+            experiments, LLM benchmarks and small tools. Content here is subject
+            to frequent change and is not representative of any finished product.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#benchmarks">View benchmarks</a>
+            <a class="btn btn--ghost" href="#tools">Browse tools</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="view-benchmarks" data-view="benchmarks" hidden>
+        <div class="page-head">
+          <h1>LLM Benchmarks</h1>
+          <p>Runnable previews of agent-built software. Each card is a clone of a
+             classic game produced by a different model under a different environment.
+             Press <strong>Play</strong> to run the browser preview.</p>
+        </div>
+
+        <div class="section-group">
+          <h2 class="section-group__title">Pac-Man clones</h2>
+          <p class="section-group__sub">Same prompt, different models &amp; environments. Browser preview uses Canvas; the Python/pygame source is available in the repo.</p>
+          <div class="cards" id="benchmarkCards"><!-- injected by app.js --></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-tools" data-view="tools" hidden>
+        <div class="page-head">
+          <h1>Tools</h1>
+          <p>A template section. Utilities and helpers will live here.</p>
+        </div>
+        <div class="empty-state">
+          <div class="empty-state__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"></path>
+            </svg>
+          </div>
+          <h3>Nothing here yet</h3>
+          <p>This template is ready for tools. Add entries when they are built.</p>
+        </div>
+      </section>
+
+      <section class="view" id="view-other" data-view="other" hidden>
+        <div class="page-head">
+          <h1>Other</h1>
+          <p>A template section for everything else.</p>
+        </div>
+        <div class="empty-state">
+          <div class="empty-state__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5" cy="12" r="1.6"></circle>
+              <circle cx="12" cy="12" r="1.6"></circle>
+              <circle cx="19" cy="12" r="1.6"></circle>
+            </svg>
+          </div>
+          <h3>Nothing here yet</h3>
+          <p>This template is ready for miscellaneous content.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Play modal -->
+  <div class="modal" id="playModal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__head">
+        <div>
+          <h2 id="modalTitle">Benchmark</h2>
+          <p id="modalSub" class="modal__sub"></p>
+        </div>
+        <button class="modal__close" data-close aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="game-wrap">
+          <canvas id="gameCanvas" width="570" height="660"></canvas>
+          <div class="game-hud">
+            <span>Score: <strong id="gameScore">0</strong></span>
+            <span>Lives: <strong id="gameLives">3</strong></span>
+            <span id="gameStatus" class="game-status"></span>
+          </div>
+          <p class="game-help">Use arrow keys (or WASD) to move. Eat all dots to win.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/js/pacman.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
